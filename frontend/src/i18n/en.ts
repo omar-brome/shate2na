@@ -1,0 +1,118 @@
+const en = {
+  app_name: 'Shate2na',
+  tagline: 'Your guide to Lebanese beaches',
+  explore_beaches: 'Explore Beaches',
+  open_map: 'Open Map',
+  write_review: 'Write a Review',
+
+  crowd_levels: {
+    empty: 'Empty',
+    quiet: 'Quiet',
+    moderate: 'Moderate',
+    busy: 'Busy',
+    packed: 'Packed',
+  },
+
+  regions: {
+    north: 'North Lebanon',
+    mount_lebanon: 'Mount Lebanon',
+    beirut: 'Beirut',
+    south: 'South Lebanon',
+  },
+
+  amenities: {
+    parking: 'Parking',
+    showers: 'Showers',
+    toilets: 'Toilets',
+    restaurants: 'Restaurants',
+    cafes: 'Cafés',
+    sun_beds: 'Sun Beds',
+    water_sports: 'Water Sports',
+    lifeguard: 'Lifeguard',
+    pet_friendly: 'Pet Friendly',
+    family_friendly: 'Family Friendly',
+  },
+
+  nav: {
+    beaches: 'Beaches',
+    map: 'Map',
+    top_rated: 'Top Rated',
+  },
+
+  home: {
+    stats_beaches: 'Beaches',
+    stats_reviews: 'Reviews',
+    stats_regions: 'Regions',
+    featured: 'Featured Beaches',
+  },
+
+  list: {
+    search_placeholder: 'Search beaches...',
+    filters: 'Filters',
+    region: 'Region',
+    all_regions: 'All Regions',
+    entrance_fee: 'Entrance Fee',
+    all: 'All',
+    free: 'Free',
+    paid: 'Paid',
+    min_rating: 'Minimum Rating',
+    amenities_label: 'Amenities',
+    apply: 'Apply',
+    clear: 'Clear',
+    no_results: 'No beaches match your search',
+    title: 'Beaches',
+    top_rated_title: 'Top Rated',
+  },
+
+  detail: {
+    about: 'About',
+    amenities: 'Amenities',
+    location: 'Location',
+    reviews: 'Reviews',
+    no_reviews: 'No reviews yet — be the first to share your experience!',
+    cleanliness: 'Cleanliness',
+    water_quality: 'Water Quality',
+    crowd_level: 'Crowd Level',
+    free: 'Free',
+    paid: 'Paid',
+    unknown: 'Unknown',
+    public: 'Public',
+    private: 'Private',
+    load_more: 'Load More',
+    reviews_count: 'reviews',
+  },
+
+  review: {
+    title: 'Write a Review',
+    display_name: 'Your Name',
+    display_name_placeholder: 'e.g. Rami from Beirut',
+    visit_date: 'Visit Date',
+    overall_rating: 'Overall Rating',
+    cleanliness: 'Cleanliness',
+    water_quality: 'Water Quality',
+    crowd_level: 'How crowded was it?',
+    comment: 'Comment',
+    comment_placeholder: 'Tell us about your day at the beach...',
+    submit: 'Submit Review',
+    submitting: 'Submitting...',
+    success_title: 'Thank You!',
+    success_message: 'Your review has been submitted successfully.',
+    back_to_beach: 'Back to Beach',
+    error_name_required: 'Please enter your name (at least 2 characters)',
+    error_rating_required: 'Please choose an overall rating',
+    error_failed: 'Something went wrong. Please try again.',
+  },
+
+  common: {
+    loading: 'Loading...',
+    error: 'Something went wrong',
+    retry: 'Retry',
+    back: 'Back',
+    view_beach: 'View Beach',
+    theme: 'Theme',
+    light: 'Light',
+    dark: 'Dark',
+  },
+};
+
+export default en;

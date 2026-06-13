@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Base ---------- */
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 font-sans text-slate-800 antialiased;
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  /* Gentle fade when toggling between light and dark. */
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+/* ---------- Dark base ---------- */
+/* slate-950 surface / slate-200 text; brand colors stay as-is. */
+.dark body {
+  background-color: #020617;
+  color: #e2e8f0;
+}
+
+/* Dark map tiles: dim + invert the OSM raster so the basemap matches the
+   dark UI. Region pins, markers and popups are not .leaflet-tile, so they
+   stay readable. Light mode is untouched. */
+html.dark .leaflet-tile {
+  filter: brightness(0.85) invert(1) contrast(0.9) hue-rotate(180deg) saturate(0.7);
+}
+
+/* ---------- Page transitions ---------- */
+
+@keyframes page-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-fade-in {
+  animation: page-fade-in 0.3s ease-out both;
+}
+
+/* ---------- Safe area helpers (notched phones) ---------- */
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* ---------- Shared wave decoration ---------- */
+
+/* Mediterranean-blue wave strip, repeatable horizontally. */
+.wave-divider {
+  display: block;
+  width: 100%;
+  height: 48px;
+  background-repeat: repeat-x;
+  background-size: 1200px 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C150,110 350,10 600,60 C850,110 1050,10 1200,60 L1200,120 L0,120 Z' fill='%230077B6'/%3E%3C/svg%3E");
+}
+
+/* White wave — for sitting on top of colored hero sections. */
+.wave-divider-white {
+  display: block;
+  width: 100%;
+  height: 48px;
+  background-repeat: repeat-x;
+  background-size: 1200px 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C150,110 350,10 600,60 C850,110 1050,10 1200,60 L1200,120 L0,120 Z' fill='%23f8fafc'/%3E%3C/svg%3E");
+}
+
+/* Slow horizontal drift, for hero wave animation. */
+@keyframes wave-drift {
+  from {
+    background-position-x: 0;
+  }
+  to {
+    background-position-x: -1200px;
+  }
+}
+
+.wave-animate {
+  animation: wave-drift 14s linear infinite;
+}
+
+/* ---------- Misc shared helpers ---------- */
+
+/* Hide scrollbars on horizontal carousels while keeping them scrollable. */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
